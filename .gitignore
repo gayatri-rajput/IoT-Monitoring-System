@@ -1,0 +1,17 @@
+# Build artifacts
+*.exe
+*.out
+*.o
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Generated ML artifacts
+models/
+*.joblib
+
+# Generated plots/data
+*.png
+sensor_data.csv
